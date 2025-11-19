@@ -1,6 +1,6 @@
 # FRED Nodes
 
-This repository contains custom nodes for ComfyUI. This is a work in progress (WIP).
+This set of comfyui nodes are deprecated, please use the new improved nodes at https://github.com/Poukpalaova/ComfyUI-FRED-Nodes_v2
 
 ## Installation
 open command windows in the custom_nodes and type:
