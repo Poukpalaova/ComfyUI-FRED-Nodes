@@ -1,6 +1,8 @@
 # FRED Nodes
 
-This set of comfyui nodes are deprecated, please use the new improved nodes at https://github.com/Poukpalaova/ComfyUI-FRED-Nodes_v2
+> [!WARNING]
+> **This repository is deprecated and no longer maintained.**
+> Development has moved to **[ComfyUI-FRED-Nodes_v2](https://github.com/Poukpalaova/ComfyUI-FRED-Nodes_v2)** — please use that repository instead.
 
 ## Installation
 open command windows in the custom_nodes and type:
